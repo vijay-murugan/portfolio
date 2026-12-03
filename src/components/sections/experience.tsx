@@ -1,6 +1,6 @@
 'use client';
 
-import { motion, useInView, useMotionValue, useSpring, useTransform } from 'framer-motion';
+import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
 import { useRef, useState } from 'react';
 import { Calendar, MapPin, Building2 } from 'lucide-react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -9,12 +9,42 @@ import { Badge } from '@/components/ui/badge';
 const EXPERIENCE = [
   {
     id: 1,
+    company: "Amazon Web Services",
+    position: "Software Development Engineer Intern",
+    location: "Portland, Oregon",
+    duration: "Sept 2026 - Nov 2026",
+    type: "Internship",
+    description: "Built agentic AI metadata extraction workflows and high-throughput 9:16 vertical video processing pipelines for live sports and enterprise client workflows.",
+    achievements: [
+      "Developed and deployed agentic AI workflows using AWS Elemental Inference, OpenSearch RAG, and structured prompt engineering with LLM tool calling to automate live sports metadata extraction and scoreboard verification across 10+ sports, reducing manual review by 60%",
+      "Engineered a high-throughput, scalable 9:16 vertical video processing pipeline in C++, AWS Elemental MediaConvert, and FFmpeg to automate dynamic overlays across 5+ enterprise client workflows, optimizing chunk distribution via AWS S3 and OpenSearch caching",
+      "Accelerated profiling, debugging, and unit testing cycles using modern developer AI workflows (AWS Kiro, Claude Code) integrated with C++/Python execution environments",
+    ],
+    technologies: ["C++", "Python", "AWS Elemental Inference", "AWS MediaConvert", "AWS S3", "FFmpeg", "OpenSearch", "AWS Kiro", "Claude Code"]
+  },
+  {
+    id: 2,
+    company: "Resilitix AI",
+    position: "Software Development Engineer Intern",
+    location: "College Station, Texas",
+    duration: "Jun 2026 - Aug 2026",
+    type: "Internship",
+    description: "Engineered multi-agent LLM workflows and full-stack Stripe subscription billing dashboards for enterprise customers.",
+    achievements: [
+      "Engineered multi-agent LLM workflows with structured prompt engineering, function execution/tool calling, and automated evals to triage billing exceptions and automate enterprise onboarding, cutting manual ops intervention by 50%",
+      "Developed interactive React and TypeScript customer dashboards integrated with a FastAPI/PostgreSQL subscription billing backend and Stripe APIs (Checkout, Subscriptions, Webhooks), processing $200,000+ ARR across 250+ enterprise customers",
+      "Implemented cryptographic signed-token validation and tiered feature-gating via Stripe Products/Prices APIs to eliminate duplicate accounts and reduce support tickets by 100%, leveraging Cursor and Claude Code workflows for rapid iteration and unit testing",
+    ],
+    technologies: ["Python", "FastAPI", "React", "TypeScript", "AI Agents & Evals", "Stripe API", "PostgreSQL", "Docker", "GCP"]
+  },
+  {
+    id: 3,
     company: "GoTo",
-    position: "Software Developement Engineer",
+    position: "Software Development Engineer",
     location: "Bengaluru, Karnataka, India",
     duration: "Jun 2023 - Aug 2025",
     type: "Full-time",
-    description: "Developed multiple microservices and APIs using Java Spring Boot for eCommerce platform handling subscription management and payments. ",
+    description: "Developed multiple microservices and APIs using Java Spring Boot for eCommerce platform handling subscription management and payments.",
     achievements: [
       "Developed a payment feature for subscription-based services using Spring Boot and integrated with third-party payment gateways",
       "Worked on the development of multiple automations to settle payments and refunds",
@@ -28,7 +58,7 @@ const EXPERIENCE = [
     technologies: ["Java", "Spring Boot", "Spring", "Python", "FastAPI", "MySQL", "DynamoDB", "AWS", "Docker", "Kubernetes"]
   },
   {
-    id: 2,
+    id: 4,
     company: "GoTo",
     position: "Software Development Engineering Intern",
     location: "Bengaluru, Karnataka, India",
@@ -138,7 +168,7 @@ function TiltCard({ children, index, isInView }: {
 
 export default function ExperienceSection() {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const isInView = true;
 
   return (
     <section ref={ref} className="w-full py-12 md:py-24 lg:py-32">

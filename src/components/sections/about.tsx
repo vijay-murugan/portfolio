@@ -6,19 +6,17 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Download } from 'lucide-react';
-import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { useInView } from 'framer-motion';
 import { useRef } from 'react';
 
 export default function About() {
   const profilePic = PlaceHolderImages.find(p => p.id === 'profile-pic');
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true });
+  const isInView = true;
 
 
-  const resumePath = '/portfolio/resumes/Vijaymurugan_AppavuSivaprakasam.pdf';
-  const mlResumePath = '/portfolio/resumes/Vijay_Murugan_ML.pdf';
+  const basePath = process.env.NODE_ENV === 'production' ? '/portfolio' : '';
+  const resumePath = `${basePath}/Vijay_Murugan_Resume.pdf`;
 
   return (
     <section className="w-full py-12 md:py-24 lg:py-32" ref={ref}>
@@ -36,7 +34,7 @@ export default function About() {
               transition={{ duration: 0.6, delay: 0.2 }}
             >
               <Image
-                src={profilePic.imageUrl}
+                src={`${basePath}/1000007506.jpg`}
                 alt="Vijay Murugan Appavu Sivaprakasam"
                 width={200}
                 height={200}
@@ -66,17 +64,9 @@ export default function About() {
           >
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
               <Button asChild className="w-full md:w-auto">
-                <a href={resumePath} download>
+                <a href={resumePath} download="Vijay_Murugan_Resume.pdf">
                   <Download className="mr-2 h-4 w-4" />
-                  Backend Resume
-                </a>
-              </Button>
-            </motion.div>
-            <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-              <Button asChild className="w-full md:w-auto">
-                <a href={mlResumePath} download>
-                  <Download className="mr-2 h-4 w-4" />
-                  ML Resume
+                  Download Resume
                 </a>
               </Button>
             </motion.div>

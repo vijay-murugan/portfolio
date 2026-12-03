@@ -5,18 +5,20 @@ import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 import { cn } from '@/lib/utils';
 
+const faviconPath = process.env.NODE_ENV === 'production' ? '/portfolio/favicon.svg' : '/favicon.svg';
+
 export const metadata: Metadata = {
   title: 'Backend & AI Engineer',
   description: 'Portfolio of a backend software engineer with AI experience.',
   icons: {
     icon: [
       {
-        url: 'portfolio/favicon.svg',
+        url: faviconPath,
         type: 'image/svg+xml',
       },
     ],
-    shortcut: 'portfolio/favicon.svg',
-    apple: 'portfolio/favicon.svg',
+    shortcut: faviconPath,
+    apple: faviconPath,
   },
 };
 

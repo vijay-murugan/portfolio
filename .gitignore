@@ -89,3 +89,7 @@ temp/
 **/public/sw.js.map
 **/public/workbox-*.js.map
 **/public/worker-*.js.map
+
+# Legacy asset folders (moved to /public/)
+/public/images/
+/public/resumes/

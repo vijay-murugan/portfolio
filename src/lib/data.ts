@@ -1,14 +1,60 @@
 export const SKILLS = {
-  "Backend": ["Java", "Spring Boot", "Spring","Python", "C", "REST APIs", "FastAPI", "Flask"],
-  "AI & Machine Learning": ["TensorFlow", "PyTorch", "scikit-learn", "GenAI", "NLP", "Computer Vision"],
-  "Databases": ["DynamoDB", "PostgreSQL", "MongoDB", "Redis", "MySQL", "Firebase"],
-  "DevOps & Cloud": ["Docker", "Kubernetes", "AWS", "Google Cloud", "CI/CD"],
-  "Frontend": ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-  "Monitoring & Logging": ["Splunk", "Sumo Logic", "Telemetry-Kibana"],
-  "Soft Skills": ["Problem Solving", "Team Collaboration", "Agile Methodologies", "Effective Communication", "Mentoring", "Leadership", "Scrum", "Kanban"],
+  "Languages": ["Python", "Java", "JavaScript", "TypeScript", "Go", "C++", "SQL", "Rust"],
+  "AI, ML & Agents": ["Agentic AI", "LangGraph", "Prompt Engineering", "LLM Tool Calling", "LLMs & RAG", "OpenSearch RAG", "Evaluation & Benchmarking", "AWS Kiro", "Claude Code", "PyTorch", "TensorFlow", "Computer Vision (YOLOv8, SAM)", "Stable Diffusion", "Gemini API", "OpenAI API", "Weights & Biases"],
+  "Backend & APIs": ["FastAPI", "GraphQL", "Spring Boot", "RESTful APIs", "gRPC", "Distributed Systems", "High Concurrency", "Microservices Architecture", "Spring Security", "Spring Cloud Gateway", "Resilience4j", "FFmpeg", "Unit Testing & Debugging", "Profiling & Optimization"],
+  "Frontend & Web": ["React", "Redux", "Next.js", "TypeScript", "Vite", "React Native", "Tailwind CSS", "HTML5/CSS3", "Canvas API"],
+  "Databases & Caching": ["PostgreSQL", "DynamoDB", "MongoDB", "Neo4j", "Redis", "MySQL", "Cassandra", "Firebase", "ChromaDB", "Multi-Region Replication", "Sharding"],
+  "Cloud, DevOps & Streaming": ["AWS (Elemental Inference, MediaConvert, S3, Lambda)", "GCP", "Terraform", "Kubernetes", "Docker", "Apache Kafka (SQS)", "CI/CD", "Jenkins", "Linux / Unix", "Git"],
+  "Embedded & IoT": ["IoT Hardware & Sensors", "Arduino Load Cells", "Embedded Systems", "Edge ML (MobileNetV2, EfficientNetV2)"],
+  "Monitoring & Integrations": ["OpenSearch", "Stripe API", "Splunk", "Sumo Logic"],
 };
 
+export const PUBLICATIONS = [
+  {
+    id: "pub-1",
+    title: "FloodSentinel: An Agentic AI Framework for Active Information Acquisition and Evidence Governance in Flood Monitoring",
+    venue: "Computers, Environment and Urban Systems (Elsevier)",
+    status: "Submitted · Manuscript #CEUS-D-26-02425",
+    role: "Co-Author",
+    authors: "Yiming Xiao, Vijay Murugan, Samuel Brody, Ali Mostafavi",
+    year: "2026",
+    url: null as string | null,
+    tags: ["Agentic AI", "Evidence Governance", "Flood Monitoring", "Multi-Agent Systems", "Urban Systems"],
+  },
+  {
+    id: "pub-2",
+    title: "Automated Shopping Cart: Reducing Long Queues One Cart At A Time",
+    venue: "2023 3rd International Conference on Smart Data Intelligence (ICSMDI) · IEEE",
+    status: "Published · DOI: 10.1109/ICSMDI57622.2023.00010",
+    role: "Co-Author",
+    authors: "Kuntal Gorai, S. V. S. C. Santosh, Skanda S., Vijay Murugan A. S., Prajwala T. R.",
+    year: "2023",
+    url: "https://ieeexplore.ieee.org/document/10127663" as string | null,
+    tags: ["Computer Vision", "Deep Learning", "IoT", "Arduino", "Android", "Firebase"],
+  },
+  {
+    id: "pub-3",
+    title: "Smart Shopping Trolley — Automated Grocery Classification & Weight Verification",
+    venue: "Government of India Patent Office",
+    status: "Granted · Indian Patent #555691",
+    role: "Inventor",
+    authors: "Vijay Murugan et al.",
+    year: "2023",
+    url: null as string | null,
+    tags: ["Patent #555691", "Edge ML", "EfficientNetV2", "MobileNetV2", "IoT Load Cells"],
+  },
+];
+
 export const PROJECTS = [
+  {
+    id: "proj-0",
+    title: "Disaster Sentinel: Multi-Agent Flood Monitoring System",
+    summary: "Engineered a stateful, county-scale flood monitoring multi-agent system on OpenClaw (7 specialized skills) backed by a Neo4j MissionSpec/EvidenceClaim knowledge graph, GraphQL query layer, and FEMA/USGS/NWS/NOAA feeds with phase-based heartbeat escalation.",
+    tags: ["Python", "OpenClaw", "Neo4j", "GraphQL", "Ollama", "Docker", "Agentic AI"],
+    repoUrl: null,
+    liveUrl: null,
+    imageId: "project-0",
+  },
   {
     id: "proj-5",
     title: "Adversarial Attack and Defense Analysis ",

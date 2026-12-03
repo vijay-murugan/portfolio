@@ -51,7 +51,7 @@ export default function Hero() {
             whileTap={{ scale: 0.95 }}
           >
             <Button asChild size="lg">
-              <Link href="#projects">View My Work</Link>
+              <Link href="/projects">View My Work</Link>
             </Button>
           </motion.div>
           <motion.div

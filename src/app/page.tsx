@@ -1,8 +1,8 @@
 import About from '@/components/sections/about';
 import Contact from '@/components/sections/contact';
 import Hero from '@/components/sections/hero';
-import Projects from '@/components/sections/projects';
 import Experience from '@/components/sections/experience';
+import Publications from '@/components/sections/publications';
 import { Separator } from '@/components/ui/separator';
 
 export default function Home() {
@@ -21,8 +21,8 @@ export default function Home() {
       <div className="container mx-auto px-4 md:px-6">
         <Separator className="my-12 bg-border/50 md:my-24" />
       </div>
-      <div id="projects" className="scroll-mt-20">
-        <Projects />
+      <div id="publications" className="scroll-mt-20">
+        <Publications />
       </div>
       <div className="container mx-auto px-4 md:px-6">
         <Separator className="my-12 bg-border/50 md:my-24" />
